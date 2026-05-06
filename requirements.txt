@@ -1,0 +1,14 @@
+streamlit
+yfinance<1.0.0
+pandas
+numpy
+scipy
+statsmodels
+plotly
+seaborn
+matplotlib
+arch
+scikit-learn
+networkx
+python-louvain
+ripser
